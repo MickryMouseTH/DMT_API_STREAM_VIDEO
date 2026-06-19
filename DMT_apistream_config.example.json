@@ -1,0 +1,31 @@
+{
+  "DC1_config": {
+    "nvr": "",
+    "user": "admin",
+    "password": "",
+    "lanes": {
+      "AN01": 1,
+      "AN02": 2
+    }
+  },
+  "DC2_nvr_ip": "",
+  "api_config": {
+    "ipaddress": "0.0.0.0",
+    "port": 8000
+  },
+  "DC2_config": {
+    "AN01": "00000000-0000-0000-0000-000000000000",
+    "AN02": "00000000-0000-0000-0000-000000000000"
+  },
+  "Plaza_config": {
+    "BK01": {"nvr": "", "user": "admin", "password": "", "channel": 1},
+    "DD11": {"nvr": "", "user": "admin", "password": "", "channel": 1}
+  },
+  "max_stream_seconds": "180",
+  "no_frame_timeout_seconds": "60",
+  "first_frame_timeout_seconds": "5",
+  "log_Level": "DEBUG",
+  "Log_Console": 1,
+  "log_Backup": 30,
+  "Log_Size": "100 MB"
+}

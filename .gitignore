@@ -1,0 +1,27 @@
+# ---- Config (มีรหัสผ่าน NVR — ห้าม commit) ----
+DMT_apistream_config.json
+*_config.json
+
+# ---- Environment ----
+.env
+.env.*
+venv/
+.venv/
+env/
+
+# ---- Logs ----
+logs/
+*.log
+*.zip
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---- OS / Editor ----
+.DS_Store
+.idea/
+.vscode/
